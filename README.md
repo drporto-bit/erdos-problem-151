@@ -1,5 +1,9 @@
 # Erdős problem 151: all graphs on at most 46 vertices
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-25-000116.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000116)
+
+Registered on Palomar, a registry of Lean-verified results, as [PALOMAR-2026-12-25-000116](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000116&version=1). Registration is not human peer review.
+
 [Erdős problem 151](https://www.erdosproblems.com/151) asks whether every graph on n vertices has a set of at most n − H(n) vertices meeting every maximal clique (with at least 2 vertices), where H(n) is the independence number guaranteed in triangle-free graphs on n vertices. **The full problem is open.**
 
 This repository proves it for every graph with **n ≤ 46**, checked in Lean 4. **This is not the largest order claimed.** [twinkevangelism/erdos-research](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) has a written proof for all graphs with n ≤ 52 (12 December 2026, expert review pending), by a different method that builds on a K4-free theorem of SanskarX10 and contributors. What this repository adds is a complete Lean proof for all graphs with n ≤ 46, from Ramsey bounds alone, by another argument. We know of no earlier end-to-end Lean proof for all graphs in this range, but the search was not exhaustive. The case n ≤ 39 is due to [veljjanoski/erdos151](https://github.com/veljjanoski/erdos151).
